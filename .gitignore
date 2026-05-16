@@ -1,0 +1,18 @@
+# Ignore these folders completely
+download/
+systemc-2.3.3/
+
+# Ignore files without extensions
+**/*
+
+# Re-include directories
+!**/
+
+# Re-include files with extensions
+!**/*.*
+
+# Re-ignore the excluded folders
+download/**
+systemc-2.3.3/**
+
+**/*.vcd
